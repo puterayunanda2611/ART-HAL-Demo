@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ART HAL Demo</string>
+
+    <!-- UI Labels and Titles -->
+    <string name="art_framework_system_service_hal">ART → Framework → System Service → HAL</string>
+    <string name="log">Log</string>
+
+    <!-- Button Labels -->
+    <string name="toggle_flashlight_camera_hal">Toggle Flashlight (Camera HAL)</string>
+    <string name="start_audio_capture_audio_hal">Start Audio Capture (Audio HAL)</string>
+    <string name="stop_audio_capture">Stop Audio Capture</string>
+    <string name="vibrate_vibrator_hal">Vibrate (Vibrator HAL)</string>
+
+    <!-- Default Display Values -->
+    <string name="accelerometer_sensors_hal_x_0_y_0_z_0">Accelerometer (Sensors HAL): x=0, y=0, z=0</string>
+    <string name="audio_rms_0">Audio RMS: 0</string>
+
+    <!-- Error messages -->
+    <string name="no_torch_capable_camera">No torch-capable camera found</string>
+    <string name="camera_permission_required">Camera permission required</string>
+    <string name="audio_recording_permission_required">Audio recording permission required</string>
+    <string name="no_accelerometer_sensor_found">No accelerometer sensor found</string>
+    <string name="torch_error">Torch error: %1$s</string>
+
+    <!-- Status messages -->
+    <string name="audio_stopped">Audio stopped</string>
+    <string name="audio_rms_format">Audio RMS ~ %1$.2f dBFS</string>
+    <string name="accelerometer_format">Accelerometer: x=%1$.2f  y=%2$.2f  z=%3$.2f</string>
+    <string name="permissions_format">Permissions -> CAMERA=%1$b, RECORD_AUDIO=%2$b</string>
+
+    <!-- HAL flow messages -->
+    <string name="torch_hal_flow">CameraManager.setTorchMode(%1$s, %2$b) -> CameraService -> Camera HAL -> Kernel -> LED</string>
+    <string name="audio_hal_flow">AudioRecord.startRecording() -> AudioFlinger -> Audio HAL -> Kernel -> Microphone</string>
+    <string name="audio_stop_flow">AudioRecord.stop()</string>
+    <string name="vibrator_hal_flow">Vibrator.vibrate() -> VibratorService -> Vibrator HAL -> Kernel -> Motor</string>
+    <string name="accelerometer_hal_flow">Accelerometer listening started -> SensorService -> Sensor HAL -> Kernel -> Hardware</string>
+
+    <!-- Intro messages -->
+    <string name="process_intro">Process: %1$d | ART executes this app in USER SPACE</string>
+    <string name="framework_intro">When you tap a button, we call Android Framework APIs; they talk via Binder to System Services;</string>
+    <string name="hal_intro">Services call HALs, which talk to kernel drivers and hardware. Data flows back up.</string>
+
+    <!-- Common words -->
+    <string name="permission">permission</string>
+    <string name="newline">\n</string>
+</resources>
